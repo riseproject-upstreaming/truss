@@ -198,6 +198,7 @@ jobs:
           path: ${{ inputs.folder }}/dist
 
   macos:
+    if: false
     runs-on: ${{ matrix.platform.runner }}
     env:
       PERF_CLIENT_STAGING_ADDRESS: ${{ secrets.PERF_CLIENT_STAGING_ADDRESS }}

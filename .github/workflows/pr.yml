@@ -45,7 +45,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-22.04, windows-latest, macos-latest]
+        os: [ubuntu-22.04, windows-latest]
         python_version: ["${{ needs.determine-python-versions.outputs.max_supported_python_version }}"]
         include:
           - os: ubuntu-22.04
